@@ -1,4 +1,4 @@
-# OneMount
+# Olist Ecommerce database
 
 Company: Olist – the Brazilian marketplace connects small businesses from all over Brazil to channels without hassle and with a single contract. Those merchants can sell their products through the Olist Store and ship them directly to the customers using Olist logistics partners.
 
